@@ -49,6 +49,7 @@
     "test-setup.ts",
     "vitest.config.ts",
     "playwright.config.ts",
-    "tests/**/*"
+    "tests/**/*",
+    "companion"
   ]
 }
